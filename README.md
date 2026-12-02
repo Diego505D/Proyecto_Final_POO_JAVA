@@ -58,3 +58,14 @@ mvnw.cmd package
 ## Importante sobre los datos
 
 El `ArrayList` vive en la memoria de la aplicación. Al detener o reiniciar el servidor, los productos registrados desaparecen. Es intencional para cumplir el requisito de no usar base de datos.
+
+
+
+
+## 🎥 Video de sustentación del proyecto
+
+- **el video no se pudo subir directamente al repositorio, debido al peso del video el cual superaba los limites de github, por lo cual optamos por una segunda opción que era la mas viable. Usar un link que lo dirigiera a una carpeta de Drive la cual contiene el video.**
+
+En el siguiente enlace se encuentra el video donde se presenta la sustentación del proyecto :
+https://drive.google.com/drive/folders/1fwNOHYG_nNeLKv6wL2F7eEltBrPMi_FY?usp=drive_link
+
